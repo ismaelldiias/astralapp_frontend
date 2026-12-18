@@ -34,9 +34,8 @@
       "expo-web-browser"
     ],
     
-    "expo": {
-      "scheme": "astralapp"
-    },
+
+    "scheme": "astralapp",
     "experiments": {
       "baseUrl": "/astralapp_frontend"
     }

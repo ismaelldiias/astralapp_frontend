@@ -7,6 +7,7 @@ import {
   ScrollView,
   TouchableOpacity,
   Text,
+  Platform,
   useWindowDimensions,
 } from "react-native";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
@@ -209,10 +210,14 @@ const LoginScreen: React.FC = () => {
 
   const [isLoading, setIsLoading] = useState(false);
 
-  const [request, response, promptAsync] = Google.useIdTokenAuthRequest({
-    webClientId: process.env.EXPO_PUBLIC_GOOGLE_CLIENT_ID!,
-    selectAccount: true,
-  });
+  const googleRedirectUri =
+  process.env.EXPO_PUBLIC_GOOGLE_REDIRECT_URI;
+
+const [request, response, promptAsync] = Google.useIdTokenAuthRequest({
+  webClientId: process.env.EXPO_PUBLIC_GOOGLE_CLIENT_ID!,
+  redirectUri: googleRedirectUri,
+  selectAccount: true,
+});
 
   // Recalcula as estrelas quando as dimensões da janela mudarem.
   const stars = useMemo<StarData[]>(

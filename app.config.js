@@ -1,11 +1,12 @@
-module.exports = ({ config }) => {
-  const experiments = { ...config.experiments };
 
-  if (process.env.DEPLOY_TARGET === "netlify") {
-    delete experiments.baseUrl;
-  } else {
-    experiments.baseUrl = "/astralapp_frontend";
-  }
+module.exports = ({ config }) => {
+  const experiments = {
+    ...config.experiments,
+    baseUrl:
+      process.env.DEPLOY_TARGET === "netlify"
+        ? undefined
+        : "/astralapp_frontend",
+  };
 
   return {
     ...config,

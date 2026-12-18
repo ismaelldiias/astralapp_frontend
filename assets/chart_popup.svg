@@ -1,0 +1,3133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="454"
+   height="454"
+   viewBox="0 0 454 454"
+   version="1.1"
+   id="svg780"
+   sodipodi:docname="chart_popup.svg"
+   inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview393"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.7709251"
+     inkscape:cx="205.25995"
+     inkscape:cy="227.28234"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg780" />
+  <defs
+     id="defs784" />
+  <title
+     id="title2">Roda astrológica simplificada</title>
+  <!-- Faixa externa colorida -->
+  <g
+     id="g5299"
+     transform="rotate(-145.95628,247.80552,259.07214)"
+     style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke">
+    <path
+       d="M 267.37,50.55 A 224,224 0 0 1 381.2,72.67 L 371.11,93.34 A 201,201 0 0 0 268.98,73.49 Z"
+       fill="#45f04d"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path6"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="m 381.2,72.67 a 224,224 0 0 1 87.5,76.07 L 449.64,161.6 A 201,201 0 0 0 371.11,93.34 Z"
+       fill="#ff4d55"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path8"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="m 468.7,148.74 a 224,224 0 0 1 37.75,109.63 l -22.94,1.61 A 201,201 0 0 0 449.64,161.6 Z"
+       fill="#5555ff"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path10"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="M 506.45,258.37 A 224,224 0 0 1 484.33,372.2 l -20.67,-10.09 a 201,201 0 0 0 19.85,-102.13 z"
+       fill="#fff83d"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path12"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="m 484.33,372.2 a 224,224 0 0 1 -76.07,87.5 L 395.4,440.64 a 201,201 0 0 0 68.26,-78.53 z"
+       fill="#43ef50"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path14"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="m 408.26,459.7 a 224,224 0 0 1 -109.63,37.75 l -1.61,-22.94 a 201,201 0 0 0 98.38,-33.87 z"
+       fill="#fff83d"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path16"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="M 298.63,497.45 A 224,224 0 0 1 184.8,475.33 l 10.09,-20.67 a 201,201 0 0 0 102.13,19.85 z"
+       fill="#5555ff"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path18"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="M 184.8,475.33 A 224,224 0 0 1 97.3,399.26 l 19.06,-12.86 a 201,201 0 0 0 78.53,68.26 z"
+       fill="#ff4d55"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path20"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="M 97.3,399.26 A 224,224 0 0 1 59.55,289.63 l 22.94,-1.61 a 201,201 0 0 0 33.87,98.38 z"
+       fill="#45f04d"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path22"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="M 59.55,289.63 A 224,224 0 0 1 81.67,175.8 l 20.67,10.09 A 201,201 0 0 0 82.49,288.02 Z"
+       fill="#fff83d"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path24"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="m 81.67,175.8 a 224,224 0 0 1 76.07,-87.5 l 12.86,19.06 a 201,201 0 0 0 -68.26,78.53 z"
+       fill="#5555ff"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path26"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+    <path
+       d="M 157.74,88.3 A 224,224 0 0 1 267.37,50.55 l 1.61,22.94 a 201,201 0 0 0 -98.38,33.87 z"
+       fill="#ff4d55"
+       stroke="#000000"
+       stroke-width="1.6"
+       id="path28"
+       style="stroke-width:5;stroke-dasharray:none;paint-order:markers fill stroke" />
+  </g>
+  <!-- Contorno e anel interno -->
+  <circle
+     cx="227"
+     cy="227"
+     r="224"
+     fill="none"
+     stroke="#000000"
+     stroke-width="6"
+     id="circle30" />
+  <circle
+     cx="227"
+     cy="227"
+     r="201"
+     fill="none"
+     stroke="#000000"
+     stroke-width="2"
+     id="circle32"
+     style="stroke-width:5;stroke-dasharray:none" />
+  <!-- Divisões das casas -->
+  <line
+     x1="227"
+     y1="149"
+     x2="227"
+     y2="26.179108"
+     stroke="#000000"
+     stroke-width="3.4"
+     id="line34" />
+  <line
+     x1="267.29205"
+     y1="160.06766"
+     x2="327.30737"
+     y2="53.304733"
+     stroke="#000000"
+     stroke-width="1.56757"
+     id="line36" />
+  <line
+     x1="294.63223"
+     y1="187.85759"
+     x2="400.8812"
+     y2="126.51154"
+     stroke="#000000"
+     stroke-width="1.58017"
+     id="line38" />
+  <line
+     x1="305"
+     y1="227"
+     x2="428.49255"
+     y2="227"
+     stroke="#000000"
+     stroke-width="3.39079"
+     id="line40" />
+  <line
+     x1="293.93188"
+     y1="267.28802"
+     x2="400.82492"
+     y2="326.98004"
+     stroke="#000000"
+     stroke-width="1.57231"
+     id="line42" />
+  <line
+     x1="264.99811"
+     y1="295.31973"
+     x2="329.04077"
+     y2="403.80786"
+     stroke="#000000"
+     stroke-width="1.67118"
+     id="line44" />
+  <line
+     x1="228.49301"
+     y1="304.99554"
+     x2="226.35025"
+     y2="428.45697"
+     stroke="#000000"
+     stroke-width="3.40891"
+     id="line46" />
+  <line
+     x1="186.70529"
+     y1="293.93362"
+     x2="126.4339"
+     y2="401.36566"
+     stroke="#000000"
+     stroke-width="1.58583"
+     id="line48" />
+  <line
+     x1="159.36794"
+     y1="266.14212"
+     x2="52.918129"
+     y2="327.60416"
+     stroke="#000000"
+     stroke-width="1.6"
+     id="line50" />
+  <line
+     x1="149"
+     y1="227"
+     x2="26.179108"
+     y2="227"
+     stroke="#000000"
+     stroke-width="3.4"
+     id="line52" />
+  <line
+     x1="159.37053"
+     y1="187.86238"
+     x2="53.386627"
+     y2="126.66936"
+     stroke="#000000"
+     stroke-width="1.61013"
+     id="line54" />
+  <line
+     x1="187.86426"
+     y1="159.37163"
+     x2="126.87215"
+     y2="53.735687"
+     stroke="#000000"
+     stroke-width="1.6"
+     id="line56" />
+  <!-- Marcações de graus -->
+  <line
+     x1="227"
+     y1="46"
+     x2="227"
+     y2="30"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line58" />
+  <line
+     x1="230.32001"
+     y1="37.029999"
+     x2="230.44"
+     y2="30.029999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line60" />
+  <line
+     x1="233.63"
+     y1="37.120003"
+     x2="233.88"
+     y2="30.120003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line62" />
+  <line
+     x1="236.94"
+     y1="37.260002"
+     x2="237.31"
+     y2="30.269997"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line64" />
+  <line
+     x1="240.25"
+     y1="37.459999"
+     x2="240.73999"
+     y2="30.480003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line66" />
+  <line
+     x1="243.12"
+     y1="42.699997"
+     x2="244.17001"
+     y2="30.75"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line68" />
+  <line
+     x1="246.85999"
+     y1="38.040001"
+     x2="247.59"
+     y2="31.080002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line70" />
+  <line
+     x1="250.16"
+     y1="38.419998"
+     x2="251.01001"
+     y2="31.470001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line72" />
+  <line
+     x1="253.44"
+     y1="38.849998"
+     x2="254.42001"
+     y2="31.919998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line74" />
+  <line
+     x1="256.72"
+     y1="39.339996"
+     x2="257.82001"
+     y2="32.43"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line76" />
+  <line
+     x1="258.42999"
+     y1="48.75"
+     x2="261.20999"
+     y2="32.989998"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line78" />
+  <line
+     x1="263.25"
+     y1="40.489998"
+     x2="264.59"
+     y2="33.620003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line80" />
+  <line
+     x1="266.5"
+     y1="41.150002"
+     x2="267.95999"
+     y2="34.300003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line82" />
+  <line
+     x1="269.73999"
+     y1="41.870003"
+     x2="271.32001"
+     y2="35.050003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line84" />
+  <line
+     x1="272.97"
+     y1="42.639999"
+     x2="274.66"
+     y2="35.849998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line86" />
+  <line
+     x1="274.88"
+     y1="48.300003"
+     x2="277.98999"
+     y2="36.709999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line88" />
+  <line
+     x1="279.37"
+     y1="44.360001"
+     x2="281.29999"
+     y2="37.629997"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line90" />
+  <line
+     x1="282.54999"
+     y1="45.300003"
+     x2="284.60001"
+     y2="38.610001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line92" />
+  <line
+     x1="285.70999"
+     y1="46.300003"
+     x2="287.88"
+     y2="39.639999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line94" />
+  <line
+     x1="288.85999"
+     y1="47.349998"
+     x2="291.14001"
+     y2="40.730003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line96" />
+  <line
+     x1="288.91"
+     y1="56.919998"
+     x2="294.38"
+     y2="41.879997"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line98" />
+  <line
+     x1="295.09"
+     y1="49.620003"
+     x2="297.60001"
+     y2="43.080002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line100" />
+  <line
+     x1="298.17999"
+     y1="50.839996"
+     x2="300.79999"
+     y2="44.339996"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line102" />
+  <line
+     x1="301.23999"
+     y1="52.099998"
+     x2="303.97"
+     y2="45.660004"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line104" />
+  <line
+     x1="304.28"
+     y1="53.43"
+     x2="307.13"
+     y2="47.029999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line106" />
+  <line
+     x1="305.17999"
+     y1="59.330002"
+     x2="310.26001"
+     y2="48.459999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line108" />
+  <line
+     x1="310.29001"
+     y1="56.230003"
+     x2="313.35999"
+     y2="49.940002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line110" />
+  <line
+     x1="313.26001"
+     y1="57.709999"
+     x2="316.44"
+     y2="51.470001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line112" />
+  <line
+     x1="316.20001"
+     y1="59.239998"
+     x2="319.48999"
+     y2="53.059998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line114" />
+  <line
+     x1="319.10999"
+     y1="60.82"
+     x2="322.51001"
+     y2="54.699997"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line116" />
+  <line
+     x1="317.5"
+     y1="70.25"
+     x2="325.5"
+     y2="56.389999"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line118" />
+  <line
+     x1="324.85999"
+     y1="64.139999"
+     x2="328.45999"
+     y2="58.139999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line120" />
+  <line
+     x1="327.67999"
+     y1="65.870003"
+     x2="331.39001"
+     y2="59.93"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line122" />
+  <line
+     x1="330.48001"
+     y1="67.650002"
+     x2="334.29001"
+     y2="61.779999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line124" />
+  <line
+     x1="333.25"
+     y1="69.480003"
+     x2="337.16"
+     y2="63.68"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line126" />
+  <line
+     x1="333.10999"
+     y1="75.459999"
+     x2="339.98999"
+     y2="65.629997"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line128" />
+  <line
+     x1="338.67999"
+     y1="73.290001"
+     x2="342.79001"
+     y2="67.620003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line130" />
+  <line
+     x1="341.34"
+     y1="75.260002"
+     x2="345.56"
+     y2="69.669998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line132" />
+  <line
+     x1="343.98001"
+     y1="77.279999"
+     x2="348.29001"
+     y2="71.760002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line134" />
+  <line
+     x1="346.57001"
+     y1="79.339996"
+     x2="350.98001"
+     y2="73.900002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line136" />
+  <line
+     x1="343.34"
+     y1="88.350006"
+     x2="353.63"
+     y2="76.089996"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line138" />
+  <line
+     x1="351.64999"
+     y1="83.610001"
+     x2="356.23999"
+     y2="78.32"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line140" />
+  <line
+     x1="354.13"
+     y1="85.800003"
+     x2="358.82001"
+     y2="80.599998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line142" />
+  <line
+     x1="356.57999"
+     y1="88.039993"
+     x2="361.35001"
+     y2="82.919998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line144" />
+  <line
+     x1="358.98999"
+     y1="90.330002"
+     x2="363.85001"
+     y2="85.289993"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line146" />
+  <line
+     x1="357.81"
+     y1="96.190002"
+     x2="366.29999"
+     y2="87.699997"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line148" />
+  <line
+     x1="363.67001"
+     y1="95.009995"
+     x2="368.70999"
+     y2="90.149994"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line150" />
+  <line
+     x1="365.95999"
+     y1="97.419998"
+     x2="371.07999"
+     y2="92.649994"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line152" />
+  <line
+     x1="368.20001"
+     y1="99.869995"
+     x2="373.39999"
+     y2="95.179993"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line154" />
+  <line
+     x1="370.39001"
+     y1="102.35001"
+     x2="375.67999"
+     y2="97.759995"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line156" />
+  <line
+     x1="365.64999"
+     y1="110.66"
+     x2="377.91"
+     y2="100.37"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line158" />
+  <line
+     x1="374.66"
+     y1="107.42999"
+     x2="380.10001"
+     y2="103.02"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line160" />
+  <line
+     x1="376.72"
+     y1="110.02"
+     x2="382.23999"
+     y2="105.71001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line162" />
+  <line
+     x1="378.73999"
+     y1="112.66"
+     x2="384.32999"
+     y2="108.44"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line164" />
+  <line
+     x1="380.70999"
+     y1="115.32001"
+     x2="386.38"
+     y2="111.21001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line166" />
+  <line
+     x1="378.54001"
+     y1="120.89"
+     x2="388.37"
+     y2="114.00999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line168" />
+  <line
+     x1="384.51999"
+     y1="120.75"
+     x2="390.32001"
+     y2="116.84"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line170" />
+  <line
+     x1="386.35001"
+     y1="123.52"
+     x2="392.22"
+     y2="119.71001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line172" />
+  <line
+     x1="388.13"
+     y1="126.32001"
+     x2="394.07001"
+     y2="122.61"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line174" />
+  <line
+     x1="389.85999"
+     y1="129.14"
+     x2="395.85999"
+     y2="125.53999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line176" />
+  <line
+     x1="383.75"
+     y1="136.5"
+     x2="397.60999"
+     y2="128.5"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line178" />
+  <line
+     x1="393.17999"
+     y1="134.89"
+     x2="399.29999"
+     y2="131.49001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line180" />
+  <line
+     x1="394.76001"
+     y1="137.8"
+     x2="400.94"
+     y2="134.50999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line182" />
+  <line
+     x1="396.29001"
+     y1="140.74001"
+     x2="402.53"
+     y2="137.56"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line184" />
+  <line
+     x1="397.76999"
+     y1="143.71001"
+     x2="404.06"
+     y2="140.64"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line186" />
+  <line
+     x1="394.67001"
+     y1="148.82001"
+     x2="405.54001"
+     y2="143.74001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line188" />
+  <line
+     x1="400.57001"
+     y1="149.72"
+     x2="406.97"
+     y2="146.87"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line190" />
+  <line
+     x1="401.89999"
+     y1="152.75999"
+     x2="408.34"
+     y2="150.03"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line192" />
+  <line
+     x1="403.16"
+     y1="155.82001"
+     x2="409.66"
+     y2="153.2"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line194" />
+  <line
+     x1="404.38"
+     y1="158.91"
+     x2="410.92001"
+     y2="156.39999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line196" />
+  <line
+     x1="397.07999"
+     y1="165.09"
+     x2="412.12"
+     y2="159.62"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line198" />
+  <line
+     x1="406.64999"
+     y1="165.14"
+     x2="413.26999"
+     y2="162.86"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line200" />
+  <line
+     x1="407.70001"
+     y1="168.28999"
+     x2="414.35999"
+     y2="166.12"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line202" />
+  <line
+     x1="408.70001"
+     y1="171.45"
+     x2="415.39001"
+     y2="169.39999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line204" />
+  <line
+     x1="409.64001"
+     y1="174.63"
+     x2="416.37"
+     y2="172.7"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line206" />
+  <line
+     x1="405.70001"
+     y1="179.12"
+     x2="417.29001"
+     y2="176.00999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line208" />
+  <line
+     x1="411.35999"
+     y1="181.03"
+     x2="418.14999"
+     y2="179.34"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line210" />
+  <line
+     x1="412.13"
+     y1="184.25999"
+     x2="418.95001"
+     y2="182.67999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line212" />
+  <line
+     x1="412.85001"
+     y1="187.5"
+     x2="419.70001"
+     y2="186.03999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line214" />
+  <line
+     x1="413.51001"
+     y1="190.75"
+     x2="420.38"
+     y2="189.41"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line216" />
+  <line
+     x1="405.25"
+     y1="195.57001"
+     x2="421.01001"
+     y2="192.78999"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line218" />
+  <line
+     x1="414.66"
+     y1="197.28"
+     x2="421.57001"
+     y2="196.17999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line220" />
+  <line
+     x1="415.14999"
+     y1="200.56"
+     x2="422.07999"
+     y2="199.58"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line222" />
+  <line
+     x1="415.57999"
+     y1="203.84"
+     x2="422.53"
+     y2="202.99001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line224" />
+  <line
+     x1="415.95999"
+     y1="207.14"
+     x2="422.92001"
+     y2="206.41"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line226" />
+  <line
+     x1="411.29999"
+     y1="210.88"
+     x2="423.25"
+     y2="209.82999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line228" />
+  <line
+     x1="416.54001"
+     y1="213.75"
+     x2="423.51999"
+     y2="213.26001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line230" />
+  <line
+     x1="416.73999"
+     y1="217.06"
+     x2="423.73001"
+     y2="216.69"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line232" />
+  <line
+     x1="416.88"
+     y1="220.37"
+     x2="423.88"
+     y2="220.12"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line234" />
+  <line
+     x1="416.97"
+     y1="223.67999"
+     x2="423.97"
+     y2="223.56"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line236" />
+  <line
+     x1="408"
+     y1="227"
+     x2="424"
+     y2="227"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line238" />
+  <line
+     x1="416.97"
+     y1="230.32001"
+     x2="423.97"
+     y2="230.44"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line240" />
+  <line
+     x1="416.88"
+     y1="233.63"
+     x2="423.88"
+     y2="233.88"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line242" />
+  <line
+     x1="416.73999"
+     y1="236.94"
+     x2="423.73001"
+     y2="237.31"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line244" />
+  <line
+     x1="416.54001"
+     y1="240.25"
+     x2="423.51999"
+     y2="240.73999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line246" />
+  <line
+     x1="411.29999"
+     y1="243.12"
+     x2="423.25"
+     y2="244.17001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line248" />
+  <line
+     x1="415.95999"
+     y1="246.85999"
+     x2="422.92001"
+     y2="247.59"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line250" />
+  <line
+     x1="415.57999"
+     y1="250.16"
+     x2="422.53"
+     y2="251.01001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line252" />
+  <line
+     x1="415.14999"
+     y1="253.44"
+     x2="422.07999"
+     y2="254.42001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line254" />
+  <line
+     x1="414.66"
+     y1="256.72"
+     x2="421.57001"
+     y2="257.82001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line256" />
+  <line
+     x1="405.25"
+     y1="258.42999"
+     x2="421.01001"
+     y2="261.20999"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line258" />
+  <line
+     x1="413.51001"
+     y1="263.25"
+     x2="420.38"
+     y2="264.59"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line260" />
+  <line
+     x1="412.85001"
+     y1="266.5"
+     x2="419.70001"
+     y2="267.95999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line262" />
+  <line
+     x1="412.13"
+     y1="269.73999"
+     x2="418.95001"
+     y2="271.32001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line264" />
+  <line
+     x1="411.35999"
+     y1="272.97"
+     x2="418.14999"
+     y2="274.66"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line266" />
+  <line
+     x1="405.70001"
+     y1="274.88"
+     x2="417.29001"
+     y2="277.98999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line268" />
+  <line
+     x1="409.64001"
+     y1="279.37"
+     x2="416.37"
+     y2="281.29999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line270" />
+  <line
+     x1="408.70001"
+     y1="282.54999"
+     x2="415.39001"
+     y2="284.60001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line272" />
+  <line
+     x1="407.70001"
+     y1="285.70999"
+     x2="414.35999"
+     y2="287.88"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line274" />
+  <line
+     x1="406.64999"
+     y1="288.85999"
+     x2="413.26999"
+     y2="291.14001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line276" />
+  <line
+     x1="397.07999"
+     y1="288.91"
+     x2="412.12"
+     y2="294.38"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line278" />
+  <line
+     x1="404.38"
+     y1="295.09"
+     x2="410.92001"
+     y2="297.60001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line280" />
+  <line
+     x1="403.16"
+     y1="298.17999"
+     x2="409.66"
+     y2="300.79999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line282" />
+  <line
+     x1="401.89999"
+     y1="301.23999"
+     x2="408.34"
+     y2="303.97"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line284" />
+  <line
+     x1="400.57001"
+     y1="304.28"
+     x2="406.97"
+     y2="307.13"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line286" />
+  <line
+     x1="394.67001"
+     y1="305.17999"
+     x2="405.54001"
+     y2="310.26001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line288" />
+  <line
+     x1="397.76999"
+     y1="310.29001"
+     x2="404.06"
+     y2="313.35999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line290" />
+  <line
+     x1="396.29001"
+     y1="313.26001"
+     x2="402.53"
+     y2="316.44"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line292" />
+  <line
+     x1="394.76001"
+     y1="316.20001"
+     x2="400.94"
+     y2="319.48999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line294" />
+  <line
+     x1="393.17999"
+     y1="319.10999"
+     x2="399.29999"
+     y2="322.51001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line296" />
+  <line
+     x1="383.75"
+     y1="317.5"
+     x2="397.60999"
+     y2="325.5"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line298" />
+  <line
+     x1="389.85999"
+     y1="324.85999"
+     x2="395.85999"
+     y2="328.45999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line300" />
+  <line
+     x1="388.13"
+     y1="327.67999"
+     x2="394.07001"
+     y2="331.39001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line302" />
+  <line
+     x1="386.35001"
+     y1="330.48001"
+     x2="392.22"
+     y2="334.29001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line304" />
+  <line
+     x1="384.51999"
+     y1="333.25"
+     x2="390.32001"
+     y2="337.16"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line306" />
+  <line
+     x1="378.54001"
+     y1="333.10999"
+     x2="388.37"
+     y2="339.98999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line308" />
+  <line
+     x1="380.70999"
+     y1="338.67999"
+     x2="386.38"
+     y2="342.79001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line310" />
+  <line
+     x1="378.73999"
+     y1="341.34"
+     x2="384.32999"
+     y2="345.56"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line312" />
+  <line
+     x1="376.72"
+     y1="343.98001"
+     x2="382.23999"
+     y2="348.29001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line314" />
+  <line
+     x1="374.66"
+     y1="346.57001"
+     x2="380.10001"
+     y2="350.98001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line316" />
+  <line
+     x1="365.64999"
+     y1="343.34"
+     x2="377.91"
+     y2="353.63"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line318" />
+  <line
+     x1="370.39001"
+     y1="351.64999"
+     x2="375.67999"
+     y2="356.23999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line320" />
+  <line
+     x1="368.20001"
+     y1="354.13"
+     x2="373.39999"
+     y2="358.82001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line322" />
+  <line
+     x1="365.95999"
+     y1="356.57999"
+     x2="371.07999"
+     y2="361.35001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line324" />
+  <line
+     x1="363.67001"
+     y1="358.98999"
+     x2="368.70999"
+     y2="363.85001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line326" />
+  <line
+     x1="357.81"
+     y1="357.81"
+     x2="366.29999"
+     y2="366.29999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line328" />
+  <line
+     x1="358.98999"
+     y1="363.67001"
+     x2="363.85001"
+     y2="368.70999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line330" />
+  <line
+     x1="356.57999"
+     y1="365.95999"
+     x2="361.35001"
+     y2="371.07999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line332" />
+  <line
+     x1="354.13"
+     y1="368.20001"
+     x2="358.82001"
+     y2="373.39999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line334" />
+  <line
+     x1="351.64999"
+     y1="370.39001"
+     x2="356.23999"
+     y2="375.67999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line336" />
+  <line
+     x1="343.34"
+     y1="365.64999"
+     x2="353.63"
+     y2="377.91"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line338" />
+  <line
+     x1="346.57001"
+     y1="374.66"
+     x2="350.98001"
+     y2="380.10001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line340" />
+  <line
+     x1="343.98001"
+     y1="376.72"
+     x2="348.29001"
+     y2="382.23999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line342" />
+  <line
+     x1="341.34"
+     y1="378.73999"
+     x2="345.56"
+     y2="384.32999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line344" />
+  <line
+     x1="338.67999"
+     y1="380.70999"
+     x2="342.79001"
+     y2="386.38"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line346" />
+  <line
+     x1="333.10999"
+     y1="378.54001"
+     x2="339.98999"
+     y2="388.37"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line348" />
+  <line
+     x1="333.25"
+     y1="384.51999"
+     x2="337.16"
+     y2="390.32001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line350" />
+  <line
+     x1="330.48001"
+     y1="386.35001"
+     x2="334.29001"
+     y2="392.22"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line352" />
+  <line
+     x1="327.67999"
+     y1="388.13"
+     x2="331.39001"
+     y2="394.07001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line354" />
+  <line
+     x1="324.85999"
+     y1="389.85999"
+     x2="328.45999"
+     y2="395.85999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line356" />
+  <line
+     x1="317.5"
+     y1="383.75"
+     x2="325.5"
+     y2="397.60999"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line358" />
+  <line
+     x1="319.10999"
+     y1="393.17999"
+     x2="322.51001"
+     y2="399.29999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line360" />
+  <line
+     x1="316.20001"
+     y1="394.76001"
+     x2="319.48999"
+     y2="400.94"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line362" />
+  <line
+     x1="313.26001"
+     y1="396.29001"
+     x2="316.44"
+     y2="402.53"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line364" />
+  <line
+     x1="310.29001"
+     y1="397.76999"
+     x2="313.35999"
+     y2="404.06"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line366" />
+  <line
+     x1="305.17999"
+     y1="394.67001"
+     x2="310.26001"
+     y2="405.54001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line368" />
+  <line
+     x1="304.28"
+     y1="400.57001"
+     x2="307.13"
+     y2="406.97"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line370" />
+  <line
+     x1="301.23999"
+     y1="401.89999"
+     x2="303.97"
+     y2="408.34"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line372" />
+  <line
+     x1="298.17999"
+     y1="403.16"
+     x2="300.79999"
+     y2="409.66"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line374" />
+  <line
+     x1="295.09"
+     y1="404.38"
+     x2="297.60001"
+     y2="410.92001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line376" />
+  <line
+     x1="288.91"
+     y1="397.07999"
+     x2="294.38"
+     y2="412.12"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line378" />
+  <line
+     x1="288.85999"
+     y1="406.64999"
+     x2="291.14001"
+     y2="413.26999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line380" />
+  <line
+     x1="285.70999"
+     y1="407.70001"
+     x2="287.88"
+     y2="414.35999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line382" />
+  <line
+     x1="282.54999"
+     y1="408.70001"
+     x2="284.60001"
+     y2="415.39001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line384" />
+  <line
+     x1="279.37"
+     y1="409.64001"
+     x2="281.29999"
+     y2="416.37"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line386" />
+  <line
+     x1="274.88"
+     y1="405.70001"
+     x2="277.98999"
+     y2="417.29001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line388" />
+  <line
+     x1="272.97"
+     y1="411.35999"
+     x2="274.66"
+     y2="418.14999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line390" />
+  <line
+     x1="269.73999"
+     y1="412.13"
+     x2="271.32001"
+     y2="418.95001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line392" />
+  <line
+     x1="266.5"
+     y1="412.85001"
+     x2="267.95999"
+     y2="419.70001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line394" />
+  <line
+     x1="263.25"
+     y1="413.51001"
+     x2="264.59"
+     y2="420.38"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line396" />
+  <line
+     x1="258.42999"
+     y1="405.25"
+     x2="261.20999"
+     y2="421.01001"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line398" />
+  <line
+     x1="256.72"
+     y1="414.66"
+     x2="257.82001"
+     y2="421.57001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line400" />
+  <line
+     x1="253.44"
+     y1="415.14999"
+     x2="254.42001"
+     y2="422.07999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line402" />
+  <line
+     x1="250.16"
+     y1="415.57999"
+     x2="251.01001"
+     y2="422.53"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line404" />
+  <line
+     x1="246.85999"
+     y1="415.95999"
+     x2="247.59"
+     y2="422.92001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line406" />
+  <line
+     x1="243.12"
+     y1="411.29999"
+     x2="244.17001"
+     y2="423.25"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line408" />
+  <line
+     x1="240.25"
+     y1="416.54001"
+     x2="240.73999"
+     y2="423.51999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line410" />
+  <line
+     x1="236.94"
+     y1="416.73999"
+     x2="237.31"
+     y2="423.73001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line412" />
+  <line
+     x1="233.63"
+     y1="416.88"
+     x2="233.88"
+     y2="423.88"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line414" />
+  <line
+     x1="230.32001"
+     y1="416.97"
+     x2="230.44"
+     y2="423.97"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line416" />
+  <line
+     x1="227"
+     y1="408"
+     x2="227"
+     y2="424"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line418" />
+  <line
+     x1="223.67999"
+     y1="416.97"
+     x2="223.56"
+     y2="423.97"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line420" />
+  <line
+     x1="220.37"
+     y1="416.88"
+     x2="220.12"
+     y2="423.88"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line422" />
+  <line
+     x1="217.06"
+     y1="416.73999"
+     x2="216.69"
+     y2="423.73001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line424" />
+  <line
+     x1="213.75"
+     y1="416.54001"
+     x2="213.26001"
+     y2="423.51999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line426" />
+  <line
+     x1="210.88"
+     y1="411.29999"
+     x2="209.82999"
+     y2="423.25"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line428" />
+  <line
+     x1="207.14001"
+     y1="415.95999"
+     x2="206.41"
+     y2="422.92001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line430" />
+  <line
+     x1="203.84"
+     y1="415.57999"
+     x2="202.98999"
+     y2="422.53"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line432" />
+  <line
+     x1="200.56"
+     y1="415.14999"
+     x2="199.58"
+     y2="422.07999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line434" />
+  <line
+     x1="197.28"
+     y1="414.66"
+     x2="196.17999"
+     y2="421.57001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line436" />
+  <line
+     x1="195.57001"
+     y1="405.25"
+     x2="192.78999"
+     y2="421.01001"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line438" />
+  <line
+     x1="190.75"
+     y1="413.51001"
+     x2="189.41"
+     y2="420.38"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line440" />
+  <line
+     x1="187.5"
+     y1="412.85001"
+     x2="186.03999"
+     y2="419.70001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line442" />
+  <line
+     x1="184.25999"
+     y1="412.13"
+     x2="182.67999"
+     y2="418.95001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line444" />
+  <line
+     x1="181.03"
+     y1="411.35999"
+     x2="179.34"
+     y2="418.14999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line446" />
+  <line
+     x1="179.12"
+     y1="405.70001"
+     x2="176.00999"
+     y2="417.29001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line448" />
+  <line
+     x1="174.63"
+     y1="409.64001"
+     x2="172.7"
+     y2="416.37"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line450" />
+  <line
+     x1="171.45"
+     y1="408.70001"
+     x2="169.39999"
+     y2="415.39001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line452" />
+  <line
+     x1="168.28999"
+     y1="407.70001"
+     x2="166.12"
+     y2="414.35999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line454" />
+  <line
+     x1="165.14"
+     y1="406.64999"
+     x2="162.86"
+     y2="413.26999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line456" />
+  <line
+     x1="165.09"
+     y1="397.07999"
+     x2="159.62"
+     y2="412.12"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line458" />
+  <line
+     x1="158.91"
+     y1="404.38"
+     x2="156.39999"
+     y2="410.92001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line460" />
+  <line
+     x1="155.82001"
+     y1="403.16"
+     x2="153.2"
+     y2="409.66"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line462" />
+  <line
+     x1="152.75999"
+     y1="401.89999"
+     x2="150.03"
+     y2="408.34"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line464" />
+  <line
+     x1="149.72"
+     y1="400.57001"
+     x2="146.87"
+     y2="406.97"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line466" />
+  <line
+     x1="148.82001"
+     y1="394.67001"
+     x2="143.74001"
+     y2="405.54001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line468" />
+  <line
+     x1="143.71001"
+     y1="397.76999"
+     x2="140.64"
+     y2="404.06"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line470" />
+  <line
+     x1="140.74001"
+     y1="396.29001"
+     x2="137.56"
+     y2="402.53"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line472" />
+  <line
+     x1="137.8"
+     y1="394.76001"
+     x2="134.50999"
+     y2="400.94"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line474" />
+  <line
+     x1="134.89"
+     y1="393.17999"
+     x2="131.49001"
+     y2="399.29999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line476" />
+  <line
+     x1="136.5"
+     y1="383.75"
+     x2="128.5"
+     y2="397.60999"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line478" />
+  <line
+     x1="129.14"
+     y1="389.85999"
+     x2="125.53999"
+     y2="395.85999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line480" />
+  <line
+     x1="126.32001"
+     y1="388.13"
+     x2="122.61"
+     y2="394.07001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line482" />
+  <line
+     x1="123.52"
+     y1="386.35001"
+     x2="119.71001"
+     y2="392.22"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line484" />
+  <line
+     x1="120.75"
+     y1="384.51999"
+     x2="116.84"
+     y2="390.32001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line486" />
+  <line
+     x1="120.89"
+     y1="378.54001"
+     x2="114.00999"
+     y2="388.37"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line488" />
+  <line
+     x1="115.32001"
+     y1="380.70999"
+     x2="111.21001"
+     y2="386.38"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line490" />
+  <line
+     x1="112.66"
+     y1="378.73999"
+     x2="108.44"
+     y2="384.32999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line492" />
+  <line
+     x1="110.02"
+     y1="376.72"
+     x2="105.71001"
+     y2="382.23999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line494" />
+  <line
+     x1="107.42999"
+     y1="374.66"
+     x2="103.02"
+     y2="380.10001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line496" />
+  <line
+     x1="110.66"
+     y1="365.64999"
+     x2="100.37"
+     y2="377.91"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line498" />
+  <line
+     x1="102.35001"
+     y1="370.39001"
+     x2="97.759995"
+     y2="375.67999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line500" />
+  <line
+     x1="99.869995"
+     y1="368.20001"
+     x2="95.179993"
+     y2="373.39999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line502" />
+  <line
+     x1="97.419998"
+     y1="365.95999"
+     x2="92.649994"
+     y2="371.07999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line504" />
+  <line
+     x1="95.009995"
+     y1="363.67001"
+     x2="90.149994"
+     y2="368.70999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line506" />
+  <line
+     x1="96.190002"
+     y1="357.81"
+     x2="87.699997"
+     y2="366.29999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line508" />
+  <line
+     x1="90.330002"
+     y1="358.98999"
+     x2="85.289993"
+     y2="363.85001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line510" />
+  <line
+     x1="88.039993"
+     y1="356.57999"
+     x2="82.919998"
+     y2="361.35001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line512" />
+  <line
+     x1="85.800003"
+     y1="354.13"
+     x2="80.600006"
+     y2="358.82001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line514" />
+  <line
+     x1="83.610001"
+     y1="351.64999"
+     x2="78.320007"
+     y2="356.23999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line516" />
+  <line
+     x1="88.350006"
+     y1="343.34"
+     x2="76.089996"
+     y2="353.63"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line518" />
+  <line
+     x1="79.339996"
+     y1="346.57001"
+     x2="73.899994"
+     y2="350.98001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line520" />
+  <line
+     x1="77.279999"
+     y1="343.98001"
+     x2="71.760002"
+     y2="348.29001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line522" />
+  <line
+     x1="75.259995"
+     y1="341.34"
+     x2="69.669998"
+     y2="345.56"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line524" />
+  <line
+     x1="73.289993"
+     y1="338.67999"
+     x2="67.620003"
+     y2="342.79001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line526" />
+  <line
+     x1="75.460007"
+     y1="333.10999"
+     x2="65.629997"
+     y2="339.98999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line528" />
+  <line
+     x1="69.480003"
+     y1="333.25"
+     x2="63.68"
+     y2="337.16"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line530" />
+  <line
+     x1="67.650002"
+     y1="330.48001"
+     x2="61.779999"
+     y2="334.29001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line532" />
+  <line
+     x1="65.870003"
+     y1="327.67999"
+     x2="59.93"
+     y2="331.39001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line534" />
+  <line
+     x1="64.139999"
+     y1="324.85999"
+     x2="58.139999"
+     y2="328.45999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line536" />
+  <line
+     x1="70.25"
+     y1="317.5"
+     x2="56.389999"
+     y2="325.5"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line538" />
+  <line
+     x1="60.82"
+     y1="319.10999"
+     x2="54.699997"
+     y2="322.51001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line540" />
+  <line
+     x1="59.239998"
+     y1="316.20001"
+     x2="53.059998"
+     y2="319.48999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line542" />
+  <line
+     x1="57.709999"
+     y1="313.26001"
+     x2="51.470001"
+     y2="316.44"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line544" />
+  <line
+     x1="56.230003"
+     y1="310.29001"
+     x2="49.940002"
+     y2="313.35999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line546" />
+  <line
+     x1="59.330002"
+     y1="305.17999"
+     x2="48.459999"
+     y2="310.26001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line548" />
+  <line
+     x1="53.43"
+     y1="304.28"
+     x2="47.029999"
+     y2="307.13"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line550" />
+  <line
+     x1="52.099998"
+     y1="301.23999"
+     x2="45.660004"
+     y2="303.97"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line552" />
+  <line
+     x1="50.839996"
+     y1="298.17999"
+     x2="44.339996"
+     y2="300.79999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line554" />
+  <line
+     x1="49.620003"
+     y1="295.09"
+     x2="43.080002"
+     y2="297.60001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line556" />
+  <line
+     x1="56.919998"
+     y1="288.91"
+     x2="41.879997"
+     y2="294.38"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line558" />
+  <line
+     x1="47.349998"
+     y1="288.85999"
+     x2="40.730003"
+     y2="291.14001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line560" />
+  <line
+     x1="46.300003"
+     y1="285.70999"
+     x2="39.639999"
+     y2="287.88"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line562" />
+  <line
+     x1="45.300003"
+     y1="282.54999"
+     x2="38.610001"
+     y2="284.60001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line564" />
+  <line
+     x1="44.360001"
+     y1="279.37"
+     x2="37.629997"
+     y2="281.29999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line566" />
+  <line
+     x1="48.300003"
+     y1="274.88"
+     x2="36.709999"
+     y2="277.98999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line568" />
+  <line
+     x1="42.639999"
+     y1="272.97"
+     x2="35.849998"
+     y2="274.66"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line570" />
+  <line
+     x1="41.870003"
+     y1="269.73999"
+     x2="35.050003"
+     y2="271.32001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line572" />
+  <line
+     x1="41.150002"
+     y1="266.5"
+     x2="34.300003"
+     y2="267.95999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line574" />
+  <line
+     x1="40.489998"
+     y1="263.25"
+     x2="33.620003"
+     y2="264.59"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line576" />
+  <line
+     x1="48.75"
+     y1="258.42999"
+     x2="32.989998"
+     y2="261.20999"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line578" />
+  <line
+     x1="39.339996"
+     y1="256.72"
+     x2="32.43"
+     y2="257.82001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line580" />
+  <line
+     x1="38.849998"
+     y1="253.44"
+     x2="31.919998"
+     y2="254.42001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line582" />
+  <line
+     x1="38.419998"
+     y1="250.16"
+     x2="31.470001"
+     y2="251.01001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line584" />
+  <line
+     x1="38.040001"
+     y1="246.85999"
+     x2="31.080002"
+     y2="247.59"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line586" />
+  <line
+     x1="42.699997"
+     y1="243.12"
+     x2="30.75"
+     y2="244.17001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line588" />
+  <line
+     x1="37.459999"
+     y1="240.25"
+     x2="30.480003"
+     y2="240.73999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line590" />
+  <line
+     x1="37.260002"
+     y1="236.94"
+     x2="30.269997"
+     y2="237.31"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line592" />
+  <line
+     x1="37.120003"
+     y1="233.63"
+     x2="30.120003"
+     y2="233.88"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line594" />
+  <line
+     x1="37.029999"
+     y1="230.32001"
+     x2="30.029999"
+     y2="230.44"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line596" />
+  <line
+     x1="46"
+     y1="227"
+     x2="30"
+     y2="227"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line598" />
+  <line
+     x1="37.029999"
+     y1="223.67999"
+     x2="30.029999"
+     y2="223.56"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line600" />
+  <line
+     x1="37.120003"
+     y1="220.37"
+     x2="30.120003"
+     y2="220.12"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line602" />
+  <line
+     x1="37.260002"
+     y1="217.06"
+     x2="30.269997"
+     y2="216.69"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line604" />
+  <line
+     x1="37.459999"
+     y1="213.75"
+     x2="30.480003"
+     y2="213.26001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line606" />
+  <line
+     x1="42.699997"
+     y1="210.88"
+     x2="30.75"
+     y2="209.82999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line608" />
+  <line
+     x1="38.040001"
+     y1="207.14"
+     x2="31.080002"
+     y2="206.41"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line610" />
+  <line
+     x1="38.419998"
+     y1="203.84"
+     x2="31.470001"
+     y2="202.99001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line612" />
+  <line
+     x1="38.849998"
+     y1="200.56"
+     x2="31.919998"
+     y2="199.58"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line614" />
+  <line
+     x1="39.339996"
+     y1="197.28"
+     x2="32.43"
+     y2="196.17999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line616" />
+  <line
+     x1="48.75"
+     y1="195.57001"
+     x2="32.989998"
+     y2="192.78999"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line618" />
+  <line
+     x1="40.489998"
+     y1="190.75"
+     x2="33.620003"
+     y2="189.41"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line620" />
+  <line
+     x1="41.150002"
+     y1="187.5"
+     x2="34.300003"
+     y2="186.03999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line622" />
+  <line
+     x1="41.870003"
+     y1="184.25999"
+     x2="35.050003"
+     y2="182.67999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line624" />
+  <line
+     x1="42.639999"
+     y1="181.03"
+     x2="35.849998"
+     y2="179.34"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line626" />
+  <line
+     x1="48.300003"
+     y1="179.12"
+     x2="36.709999"
+     y2="176.00999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line628" />
+  <line
+     x1="44.360001"
+     y1="174.63"
+     x2="37.629997"
+     y2="172.7"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line630" />
+  <line
+     x1="45.300003"
+     y1="171.45"
+     x2="38.610001"
+     y2="169.39999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line632" />
+  <line
+     x1="46.300003"
+     y1="168.28999"
+     x2="39.639999"
+     y2="166.12"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line634" />
+  <line
+     x1="47.349998"
+     y1="165.14"
+     x2="40.730003"
+     y2="162.86"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line636" />
+  <line
+     x1="56.919998"
+     y1="165.09"
+     x2="41.879997"
+     y2="159.62"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line638" />
+  <line
+     x1="49.620003"
+     y1="158.91"
+     x2="43.080002"
+     y2="156.39999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line640" />
+  <line
+     x1="50.839996"
+     y1="155.82001"
+     x2="44.339996"
+     y2="153.2"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line642" />
+  <line
+     x1="52.099998"
+     y1="152.75999"
+     x2="45.660004"
+     y2="150.03"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line644" />
+  <line
+     x1="53.43"
+     y1="149.72"
+     x2="47.029999"
+     y2="146.87"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line646" />
+  <line
+     x1="59.330002"
+     y1="148.82001"
+     x2="48.459999"
+     y2="143.74001"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line648" />
+  <line
+     x1="56.230003"
+     y1="143.71001"
+     x2="49.940002"
+     y2="140.64"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line650" />
+  <line
+     x1="57.709999"
+     y1="140.74001"
+     x2="51.470001"
+     y2="137.56"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line652" />
+  <line
+     x1="59.239998"
+     y1="137.8"
+     x2="53.059998"
+     y2="134.50999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line654" />
+  <line
+     x1="60.82"
+     y1="134.89"
+     x2="54.699997"
+     y2="131.49001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line656" />
+  <line
+     x1="70.202171"
+     y1="136.41713"
+     x2="54.302063"
+     y2="127.23958"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line658" />
+  <line
+     x1="64.139999"
+     y1="129.14"
+     x2="58.139999"
+     y2="125.53999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line660" />
+  <line
+     x1="65.870003"
+     y1="126.32001"
+     x2="59.93"
+     y2="122.61"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line662" />
+  <line
+     x1="67.650002"
+     y1="123.52"
+     x2="61.779999"
+     y2="119.71001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line664" />
+  <line
+     x1="69.480003"
+     y1="120.75"
+     x2="63.68"
+     y2="116.84"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line666" />
+  <line
+     x1="75.460007"
+     y1="120.89"
+     x2="65.629997"
+     y2="114.00999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line668" />
+  <line
+     x1="73.289993"
+     y1="115.32001"
+     x2="67.620003"
+     y2="111.21001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line670" />
+  <line
+     x1="75.259995"
+     y1="112.66"
+     x2="69.669998"
+     y2="108.44"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line672" />
+  <line
+     x1="77.279999"
+     y1="110.02"
+     x2="71.760002"
+     y2="105.71001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line674" />
+  <line
+     x1="79.339996"
+     y1="107.42999"
+     x2="73.899994"
+     y2="103.02"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line676" />
+  <line
+     x1="88.350006"
+     y1="110.66"
+     x2="76.089996"
+     y2="100.37"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line678" />
+  <line
+     x1="83.610001"
+     y1="102.35001"
+     x2="78.320007"
+     y2="97.759995"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line680" />
+  <line
+     x1="85.800003"
+     y1="99.869995"
+     x2="80.600006"
+     y2="95.179993"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line682" />
+  <line
+     x1="88.039993"
+     y1="97.419998"
+     x2="82.919998"
+     y2="92.649994"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line684" />
+  <line
+     x1="90.330002"
+     y1="95.009995"
+     x2="85.289993"
+     y2="90.149994"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line686" />
+  <line
+     x1="96.190002"
+     y1="96.190002"
+     x2="87.699997"
+     y2="87.699997"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line688" />
+  <line
+     x1="95.009995"
+     y1="90.330002"
+     x2="90.149994"
+     y2="85.289993"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line690" />
+  <line
+     x1="97.419998"
+     y1="88.039993"
+     x2="92.649994"
+     y2="82.919998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line692" />
+  <line
+     x1="99.869995"
+     y1="85.800003"
+     x2="95.179993"
+     y2="80.599998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line694" />
+  <line
+     x1="102.35001"
+     y1="83.610001"
+     x2="97.759995"
+     y2="78.32"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line696" />
+  <line
+     x1="110.66"
+     y1="88.350006"
+     x2="100.37"
+     y2="76.089996"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line698" />
+  <line
+     x1="107.42999"
+     y1="79.339996"
+     x2="103.02"
+     y2="73.900002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line700" />
+  <line
+     x1="110.02"
+     y1="77.279999"
+     x2="105.71001"
+     y2="71.760002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line702" />
+  <line
+     x1="112.66"
+     y1="75.260002"
+     x2="108.44"
+     y2="69.669998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line704" />
+  <line
+     x1="115.32001"
+     y1="73.290001"
+     x2="111.21001"
+     y2="67.620003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line706" />
+  <line
+     x1="120.89"
+     y1="75.459999"
+     x2="114.00999"
+     y2="65.629997"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line708" />
+  <line
+     x1="120.75"
+     y1="69.480003"
+     x2="116.84"
+     y2="63.68"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line710" />
+  <line
+     x1="123.52"
+     y1="67.650002"
+     x2="119.71001"
+     y2="61.779999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line712" />
+  <line
+     x1="126.32001"
+     y1="65.870003"
+     x2="122.61"
+     y2="59.93"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line714" />
+  <line
+     x1="129.14"
+     y1="64.139999"
+     x2="125.53999"
+     y2="58.139999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line716" />
+  <line
+     x1="136.5"
+     y1="70.25"
+     x2="128.5"
+     y2="56.389999"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line718" />
+  <line
+     x1="134.89"
+     y1="60.82"
+     x2="131.49001"
+     y2="54.699997"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line720" />
+  <line
+     x1="137.8"
+     y1="59.239998"
+     x2="134.50999"
+     y2="53.059998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line722" />
+  <line
+     x1="140.74001"
+     y1="57.709999"
+     x2="137.56"
+     y2="51.470001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line724" />
+  <line
+     x1="143.71001"
+     y1="56.230003"
+     x2="140.64"
+     y2="49.940002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line726" />
+  <line
+     x1="148.82001"
+     y1="59.330002"
+     x2="143.74001"
+     y2="48.459999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line728" />
+  <line
+     x1="149.72"
+     y1="53.43"
+     x2="146.87"
+     y2="47.029999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line730" />
+  <line
+     x1="152.75999"
+     y1="52.099998"
+     x2="150.03"
+     y2="45.660004"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line732" />
+  <line
+     x1="155.82001"
+     y1="50.839996"
+     x2="153.2"
+     y2="44.339996"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line734" />
+  <line
+     x1="158.91"
+     y1="49.620003"
+     x2="156.39999"
+     y2="43.080002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line736" />
+  <line
+     x1="165.09"
+     y1="56.919998"
+     x2="159.62"
+     y2="41.879997"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line738" />
+  <line
+     x1="165.14"
+     y1="47.349998"
+     x2="162.86"
+     y2="40.730003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line740" />
+  <line
+     x1="168.28999"
+     y1="46.300003"
+     x2="166.12"
+     y2="39.639999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line742" />
+  <line
+     x1="171.45"
+     y1="45.300003"
+     x2="169.39999"
+     y2="38.610001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line744" />
+  <line
+     x1="174.63"
+     y1="44.360001"
+     x2="172.7"
+     y2="37.629997"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line746" />
+  <line
+     x1="179.12"
+     y1="48.300003"
+     x2="176.00999"
+     y2="36.709999"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line748" />
+  <line
+     x1="181.03"
+     y1="42.639999"
+     x2="179.34"
+     y2="35.849998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line750" />
+  <line
+     x1="184.25999"
+     y1="41.870003"
+     x2="182.67999"
+     y2="35.050003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line752" />
+  <line
+     x1="187.5"
+     y1="41.150002"
+     x2="186.03999"
+     y2="34.300003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line754" />
+  <line
+     x1="190.75"
+     y1="40.489998"
+     x2="189.41"
+     y2="33.620003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line756" />
+  <line
+     x1="195.57001"
+     y1="48.75"
+     x2="192.78999"
+     y2="32.989998"
+     stroke="#333333"
+     stroke-width="1.3"
+     id="line758" />
+  <line
+     x1="197.28"
+     y1="39.339996"
+     x2="196.17999"
+     y2="32.43"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line760" />
+  <line
+     x1="200.56"
+     y1="38.849998"
+     x2="199.58"
+     y2="31.919998"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line762" />
+  <line
+     x1="203.84"
+     y1="38.419998"
+     x2="202.98999"
+     y2="31.470001"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line764" />
+  <line
+     x1="207.14001"
+     y1="38.040001"
+     x2="206.41"
+     y2="31.080002"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line766" />
+  <line
+     x1="210.88"
+     y1="42.699997"
+     x2="209.82999"
+     y2="30.75"
+     stroke="#333333"
+     stroke-width="0.95"
+     id="line768" />
+  <line
+     x1="213.75"
+     y1="37.459999"
+     x2="213.26001"
+     y2="30.480003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line770" />
+  <line
+     x1="217.06"
+     y1="37.260002"
+     x2="216.69"
+     y2="30.269997"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line772" />
+  <line
+     x1="220.37"
+     y1="37.120003"
+     x2="220.12"
+     y2="30.120003"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line774" />
+  <line
+     x1="223.67999"
+     y1="37.029999"
+     x2="223.56"
+     y2="30.029999"
+     stroke="#333333"
+     stroke-width="0.55"
+     id="line776" />
+  <!-- Centro vazio, sem planetas nem linhas coloridas -->
+  <circle
+     cx="227"
+     cy="227"
+     r="78"
+     fill="#fff"
+     stroke="#000000"
+     stroke-width="7"
+     id="circle778"
+     style="fill:none" />
+</svg>

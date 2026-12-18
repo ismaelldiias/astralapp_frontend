@@ -1,0 +1,12 @@
+export { default as Aries } from './aries3.svg';
+export { default as Touro } from './touro3.svg';
+export { default as Gemeos } from './gemeos3.svg';
+export { default as Cancer } from './cancer3.svg';
+export { default as Leao } from './leao3.svg';
+export { default as Virgem } from './virgem3.svg';
+export { default as Libra } from './libra3.svg';
+export { default as Escorpiao } from './escorpiao3.svg';
+export { default as Sagitario } from './sagitario3.svg';
+export { default as Capricornio } from './capricornio3.svg';
+export { default as Aquario } from './aquario3.svg';
+export { default as Peixes } from './peixes3.svg';

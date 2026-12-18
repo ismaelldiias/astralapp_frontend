@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="447" height="447" viewBox="0 0 447 447">
+  <title>Símbolo circular com doze divisões e centro vazado</title>
+  <circle cx="223.5" cy="223.5" r="212" fill="none" stroke="#000" stroke-width="22"/>
+  <path d="M 233.771,39.787 A 184,184 0 0 1 306.461,59.264" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 324.252,69.535 A 184,184 0 0 1 377.465,122.748" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 387.736,140.539 A 184,184 0 0 1 407.213,213.229" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 407.213,233.771 A 184,184 0 0 1 387.736,306.461" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 377.465,324.252 A 184,184 0 0 1 324.252,377.465" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 306.461,387.736 A 184,184 0 0 1 233.771,407.213" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 213.229,407.213 A 184,184 0 0 1 140.539,387.736" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 122.748,377.465 A 184,184 0 0 1 69.535,324.252" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 59.264,306.461 A 184,184 0 0 1 39.787,233.771" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 39.787,213.229 A 184,184 0 0 1 59.264,140.539" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 69.535,122.748 A 184,184 0 0 1 122.748,69.535" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <path d="M 140.539,59.264 A 184,184 0 0 1 213.229,39.787" fill="none" stroke="#000" stroke-width="22" stroke-linecap="butt"/>
+  <line x1="223.500" y1="156.500" x2="223.500" y2="83.500" stroke="#000" stroke-width="28" stroke-linecap="butt"/>
+  <line x1="257.000" y1="165.476" x2="293.500" y2="102.256" stroke="#000" stroke-width="20" stroke-linecap="butt"/>
+  <line x1="281.524" y1="190.000" x2="344.744" y2="153.500" stroke="#000" stroke-width="20" stroke-linecap="butt"/>
+  <line x1="290.500" y1="223.500" x2="363.500" y2="223.500" stroke="#000" stroke-width="28" stroke-linecap="butt"/>
+  <line x1="281.524" y1="257.000" x2="344.744" y2="293.500" stroke="#000" stroke-width="20" stroke-linecap="butt"/>
+  <line x1="257.000" y1="281.524" x2="293.500" y2="344.744" stroke="#000" stroke-width="20" stroke-linecap="butt"/>
+  <line x1="223.500" y1="290.500" x2="223.500" y2="363.500" stroke="#000" stroke-width="28" stroke-linecap="butt"/>
+  <line x1="190.000" y1="281.524" x2="153.500" y2="344.744" stroke="#000" stroke-width="20" stroke-linecap="butt"/>
+  <line x1="165.476" y1="257.000" x2="102.256" y2="293.500" stroke="#000" stroke-width="20" stroke-linecap="butt"/>
+  <line x1="156.500" y1="223.500" x2="83.500" y2="223.500" stroke="#000" stroke-width="28" stroke-linecap="butt"/>
+  <line x1="165.476" y1="190.000" x2="102.256" y2="153.500" stroke="#000" stroke-width="20" stroke-linecap="butt"/>
+  <line x1="190.000" y1="165.476" x2="153.500" y2="102.256" stroke="#000" stroke-width="20" stroke-linecap="butt"/>
+  <circle cx="223.5" cy="223.5" r="68" fill="#000"/>
+  <circle cx="223.5" cy="223.5" r="49" fill="#fff"/>
+</svg>

@@ -1,12 +1,13 @@
 {
+
+  
   "expo": {
-    "name": "mapanatal",
+    "name": "Mapanatal",
     "slug": "mapanatal",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -19,11 +20,26 @@
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+      }
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-font",
+      "@react-native-community/datetimepicker",
+      "expo-web-browser"
+    ],
+    
+    "expo": {
+      "scheme": "astralapp"
+    },
+    "experiments": {
+      "baseUrl": "/astralapp_frontend"
     }
+
   }
 }
